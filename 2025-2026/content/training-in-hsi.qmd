@@ -10,13 +10,35 @@ type: class
 
 ## Synopsis
 
+This class addresses **training as a core property of Human–System Integration (HSI)** rather than a secondary activity that follows system deployment. Starting from classical notions of **usability** and **user experience (UX)**, the course progressively introduces **learnability**, **acceptance**, and **training engineering** as critical dimensions for complex interactive systems.
+
+The lecture emphasizes that well-designed systems are not necessarily *walk-up-and-use*, especially in safety-critical and command-and-control contexts. Through industrial examples (aviation, space systems, cockpit procedures) and theoretical models (ISO standards, TAM, learnability curves), the session shows how **training, interface design, and system similarity** must be jointly engineered to support users over time, from novice to expert.
+
+## Slides 
+
+![Slides Training in HSI](assets/InteractiveSystemsProperties_LearningandTraining.pdf){width=100% height="600px" toolbar=0 navpanes=0 scrollbar=0 statusbar=0 messages=0 view=Fit}
 
 ## Session Objectives
 
+By the end of this session, students should be able to:
+
+- Distinguish clearly between **usability**, **user experience (UX)**, **acceptance**, and **learnability**
+- Explain why training cannot compensate for poor interactive system design
+- Identify **learnability properties** (predictability, consistency, familiarity, generalizability, etc.)
+- Analyze how **training effectiveness, efficiency, and satisfaction** can be assessed
+- Understand the specific challenges of training in **complex and safety-critical systems**
+- Recognize the importance of **system similarity** and **differential training** in industrial contexts
+
 ## Key Concepts
 
-## In-Class Activities
-
-## Preparation & Readings
-
-## Notes
+- Human–System Integration (HSI)
+- Interactive systems vs. reactive or transformational systems
+- Usability (ISO 9241-11): effectiveness, efficiency, satisfaction
+- User Experience (UX) dimensions: aesthetics, emotion, meaning, stimulation, identification, social connectedness
+- Learnability as a first-class system property
+- Learning curves and forgetting curves
+- Training effectiveness, efficiency, and satisfaction
+- Technology Acceptance Model (TAM)
+- Differential training and cross-qualification
+- Command and control systems
+- POISE framework (People, Organization, Interactive System, Environment, System)
