@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Provisional HSI project brief for the AeroSec maritime drone demonstrator.">
+<meta name="description" content="HSI case study based on the AeroSec European defence cloud project and its Eurosentinel maritime surveillance demonstrator.">
 
-<title>Course Project: AeroSec Maritime Drone Demonstrator – HSI Course</title>
+<title>Course Project: AeroSec Maritime Surveillance Case – HSI Course</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -296,11 +296,20 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#course-project-aerosec-maritime-drone-demonstrator" id="toc-course-project-aerosec-maritime-drone-demonstrator" class="nav-link active" data-scroll-target="#course-project-aerosec-maritime-drone-demonstrator">Course Project: AeroSec Maritime Drone Demonstrator</a>
+  <li><a href="#course-project-aerosec-maritime-surveillance-case" id="toc-course-project-aerosec-maritime-surveillance-case" class="nav-link active" data-scroll-target="#course-project-aerosec-maritime-surveillance-case">Course Project: AeroSec Maritime Surveillance Case</a>
   <ul class="collapse">
-  <li><a href="#project-overview" id="toc-project-overview" class="nav-link" data-scroll-target="#project-overview">Project Overview</a></li>
+  <li><a href="#the-aerosec-project" id="toc-the-aerosec-project" class="nav-link" data-scroll-target="#the-aerosec-project">The AeroSec Project</a></li>
+  <li><a href="#eurosentinel-the-mbse-demonstrator" id="toc-eurosentinel-the-mbse-demonstrator" class="nav-link" data-scroll-target="#eurosentinel-the-mbse-demonstrator">Eurosentinel: the MBSE Demonstrator</a></li>
+  <li><a href="#the-maritime-reference-scenario" id="toc-the-maritime-reference-scenario" class="nav-link" data-scroll-target="#the-maritime-reference-scenario">The Maritime Reference Scenario</a>
+  <ul class="collapse">
+  <li><a href="#seven-operational-agents" id="toc-seven-operational-agents" class="nav-link" data-scroll-target="#seven-operational-agents">Seven operational agents</a></li>
+  <li><a href="#four-phases" id="toc-four-phases" class="nav-link" data-scroll-target="#four-phases">Four phases</a></li>
+  <li><a href="#three-variants" id="toc-three-variants" class="nav-link" data-scroll-target="#three-variants">Three variants</a></li>
+  <li><a href="#human-roles" id="toc-human-roles" class="nav-link" data-scroll-target="#human-roles">Human roles</a></li>
+  </ul></li>
   <li><a href="#hsi-focus" id="toc-hsi-focus" class="nav-link" data-scroll-target="#hsi-focus">HSI Focus</a></li>
-  <li><a href="#project-documents" id="toc-project-documents" class="nav-link" data-scroll-target="#project-documents">Project Documents</a></li>
+  <li><a href="#case-study-sessions" id="toc-case-study-sessions" class="nav-link" data-scroll-target="#case-study-sessions">Case-Study Sessions</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -310,12 +319,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Course Project: AeroSec Maritime Drone Demonstrator</h1>
+<h1 class="title">Course Project: AeroSec Maritime Surveillance Case</h1>
 </div>
 
 <div>
   <div class="description">
-    Provisional HSI project brief for the AeroSec maritime drone demonstrator.
+    HSI case study based on the AeroSec European defence cloud project and its Eurosentinel maritime surveillance demonstrator.
   </div>
 </div>
 
@@ -332,21 +341,209 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="course-project-aerosec-maritime-drone-demonstrator" class="level1">
-<h1>Course Project: AeroSec Maritime Drone Demonstrator</h1>
-<section id="project-overview" class="level2">
-<h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
-<p>For this year’s case, students will work on the <strong>AeroSec project</strong>, in which they are asked to build a drone demonstrator for maritime defense operations. This is a new case for the course and replaces the previous year’s distributed satellite control-and-command-center project.</p>
-<p>The detailed project documents have not yet been provided. This brief therefore records only the information currently available; project purpose, stakeholders, operating context, constraints, requirements, and deliverables will be updated from the source documents when they are supplied.</p>
+<section id="course-project-aerosec-maritime-surveillance-case" class="level1">
+<h1>Course Project: AeroSec Maritime Surveillance Case</h1>
+<section id="the-aerosec-project" class="level2">
+<h2 class="anchored" data-anchor-id="the-aerosec-project">The AeroSec Project</h2>
+<p>AeroSec is a European project (EU Digital Europe Programme, Grant Agreement No.&nbsp;101168171) that contributes to a <strong>European Defence Cloud</strong>: secure, sovereign and interoperable means for nations and industry to design defence systems together. Multi-country defence programmes need partners with different security rules, tools and data models to work on the same system of systems.</p>
+<p>The industrial consortium includes Airbus Defence and Space (Germany and Spain), Cefriel, Dassault Aviation, Indra, Leonardo, Dassault Systèmes and 3DS Outscale, working with universities (TU Delft, KTU, ESTIA, ISAE-SUPAERO, Helmut Schmidt University, Linköping University).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 76%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>What it refers to</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>AeroSec</strong></td>
+<td>The collaborative engineering project.</td>
+</tr>
+<tr class="even">
+<td><strong>HSMP</strong></td>
+<td>The High Security Multicloud Platform, where partners collaborate in secure Common Working Environments (CWEs).</td>
+</tr>
+<tr class="odd">
+<td><strong>Eurosentinel</strong></td>
+<td>The demonstrator engineered on that platform: the system of interest of our case.</td>
+</tr>
+<tr class="even">
+<td><strong>European Defence Cloud (EDC)</strong></td>
+<td>The wider strategic goal of sovereign, secure, interoperable defence-cloud capabilities in Europe.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="eurosentinel-the-mbse-demonstrator" class="level2">
+<h2 class="anchored" data-anchor-id="eurosentinel-the-mbse-demonstrator">Eurosentinel: the MBSE Demonstrator</h2>
+<p>AeroSec builds three demonstrators of the platform: distributed identity and access management, multicloud services, and <strong>digital engineering with model-based systems engineering (MBSE)</strong>. The third one, Eurosentinel, is our case. It models a maritime surveillance and protection mission, using Dassault Systèmes tools (CATIA Magic for mission and architecture models, CATIA for 3D mock-ups). Students from several European universities work on it, using no restricted data.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="resources/ds-sentinel.jpg" class="img-fluid figure-img" alt="Cut-away 3D model of a surveillance aircraft with a radar dish in the nose"></p>
+<figcaption>3D mock-up from the AeroSec MBSE demonstrator (DS Sentinel, CATIA 3DEXPERIENCE)</figcaption>
+</figure>
+</div>
+<p>The model describes who does what, with which information and under whose authority, so that teams can compare designs and evaluate how humans and machines coordinate. It is at the concept and demonstration stage.</p>
+<p>ESTIA (FlexTech chair) and ISAE-SUPAERO lead <strong>Human Systems Integration (HSI)</strong> in the project, with an HSI Plan that the study notes summarise.</p>
+</section>
+<section id="the-maritime-reference-scenario" class="level2">
+<h2 class="anchored" data-anchor-id="the-maritime-reference-scenario">The Maritime Reference Scenario</h2>
+<section id="seven-operational-agents" class="level3">
+<h3 class="anchored" data-anchor-id="seven-operational-agents">Seven operational agents</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 75%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Agent</th>
+<th>Role in the scenario</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Airbase</strong></td>
+<td>Readiness, maintenance, launch, recovery and rotation of assets (the exact launch and recovery set-up is still open).</td>
+</tr>
+<tr class="even">
+<td><strong>Maritime Patrol Aircraft (MPA)</strong></td>
+<td>Carries the flight crew and the drone operators, fuses sensor data, reports to C2 and supervises the drones.</td>
+</tr>
+<tr class="odd">
+<td><strong>C2 node</strong></td>
+<td>Analyses the MPA’s information, consolidates assessments and sends decisions back. Holds final engagement authority.</td>
+</tr>
+<tr class="even">
+<td><strong>Drone 1</strong></td>
+<td>The effector, a one-way drone supervised from the MPA and used only with human authorization.</td>
+</tr>
+<tr class="odd">
+<td><strong>Drone 2</strong></td>
+<td>Intelligence, surveillance and reconnaissance (ISR): tracking, visual confirmation, damage assessment.</td>
+</tr>
+<tr class="even">
+<td><strong>Commercial vessel</strong></td>
+<td>The civilian ship that may be affected; it reports its status and receives warnings or instructions.</td>
+</tr>
+<tr class="odd">
+<td><strong>Threat</strong></td>
+<td>An external contact whose identity and intent are uncertain at first.</td>
+</tr>
+</tbody>
+</table>
+<p>The main information chain runs: drone and MPA sensors → MPA tactical picture → C2 assessment and decision → MPA supervision of the drones.</p>
+</section>
+<section id="four-phases" class="level3">
+<h3 class="anchored" data-anchor-id="four-phases">Four phases</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 43%">
+<col style="width: 34%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>What happens</th>
+<th>HSI issue</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Surveillance</strong></td>
+<td>The MPA fuses its own and the drones’ sensor data and shares the tactical picture with C2.</td>
+<td>Vigilance drops during long automated phases; operators need to see the mode and mission status.</td>
+</tr>
+<tr class="even">
+<td><strong>2. Threat detection</strong></td>
+<td>The MPA and drones detect and report a possible threat; C2 reviews identity, confidence and severity.</td>
+<td>Tell <em>probable</em> from <em>confirmed</em>; show the source, time and uncertainty of each piece of information.</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Neutralization</strong></td>
+<td>C2 decides; MPA operators supervise the assigned drone.</td>
+<td>Keep “preliminary tasking” and “final authorization” clearly distinct, in the interface and in people’s heads.</td>
+</tr>
+<tr class="even">
+<td><strong>4. Assessment</strong></td>
+<td>The MPA and the remaining drone collect evidence of the outcome for C2 (Battle Damage Assessment).</td>
+<td>Flag missing or uncertain evidence before C2 closes the mission.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="three-variants" class="level3">
+<h3 class="anchored" data-anchor-id="three-variants">Three variants</h3>
+<ul>
+<li><strong>Nominal:</strong> communications and drones work as expected; tests the baseline tasks, roles and handovers.</li>
+<li><strong>Off-nominal:</strong> degraded but manageable (late messages, conflicting data, ambiguous classification); tests adaptation, shared situation awareness and recovery.</li>
+<li><strong>Emergency:</strong> time- or safety-critical (loss of drone control, immediate abort); tests authority, meaningful human control and safety barriers under pressure.</li>
+</ul>
+</section>
+<section id="human-roles" class="level3">
+<h3 class="anchored" data-anchor-id="human-roles">Human roles</h3>
+<ul>
+<li><strong>C2:</strong> Mission Commander (overall oversight, escalation), C2 Commander (immediate operational decisions), Battle Manager (operational picture, resources), Identification Analyst, Intelligence Analyst, Tactical Data Link Manager (communications, receipt of critical messages). The boundary of authority between the two commanders is not settled yet.</li>
+<li><strong>MPA:</strong> pilot and copilot (flight safety), sensor drone operator (Drone 2), effector drone operator (Drone 1), Tactical Data Link Manager, and possibly an identification or sensor analyst. Having two separate drone operators is a working assumption.</li>
+<li><strong>Airbase:</strong> readiness, maintenance, logistics, launch and recovery personnel, outside the current real-time analysis.</li>
+<li><strong>Commercial vessel:</strong> captain and crew, who need information they can act on as civilians.</li>
+<li><strong>Machine support:</strong> C2 displays, databases and decision support; MPA mission displays and data links; drone navigation, sensors, telemetry and health monitoring.</li>
+</ul>
+</section>
 </section>
 <section id="hsi-focus" class="level2">
 <h2 class="anchored" data-anchor-id="hsi-focus">HSI Focus</h2>
-<p>Students will apply course methods to understand the project as a sociotechnical system and to reason about how people, technology, organization, and operating context interact. The case-study sessions will use the AeroSec brief as their shared context.</p>
-<p>The class will develop its analysis from the provided project evidence rather than assuming unconfirmed system capabilities or requirements.</p>
+<p>Your job is to bring the humans into this system of systems. For each task in the scenario, ask:</p>
+<ul>
+<li>Is it <strong>situation awareness</strong>, <strong>decision making</strong> or <strong>action taking</strong>?</li>
+<li>Is it <strong>skill</strong>, <strong>rule</strong> or <strong>knowledge</strong> based (Rasmussen)? Decision and knowledge-based tasks are the first candidates for decomposition.</li>
+<li>What <strong>information</strong> and <strong>capabilities</strong> does the operator need (knowledge of the area, recognising friend or foe, etc.)?</li>
+</ul>
+<p>Keep in mind the plan’s recurring priorities: clear authority, shared situation awareness, visible automation modes, manageable workload, acknowledged communications, decision support that shows uncertainty, error recovery, and training for degraded conditions.</p>
+<p>Work on <strong>one detailed nominal scenario</strong> first. Explore off-nominal and emergency variants only once the nominal case is complete.</p>
 </section>
-<section id="project-documents" class="level2">
-<h2 class="anchored" data-anchor-id="project-documents">Project Documents</h2>
-<p>Project-specific documents will be linked here once available. The <a href="https://ntrs.nasa.gov/citations/20210010952">NASA HSI Handbook</a> and the general HSI readings on the <a href="../2026-2027/resources.html">resources page</a> remain relevant.</p>
+<section id="case-study-sessions" class="level2">
+<h2 class="anchored" data-anchor-id="case-study-sessions">Case-Study Sessions</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Time</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wed 16 December</td>
+<td>10:30-12:30</td>
+<td><a href="../2026-2027/content/aerosec-case-study-2026-12-16-session.html">Get into the case</a>: rich picture of the situation, stakeholders, facts vs.&nbsp;assumptions vs.&nbsp;open questions</td>
+</tr>
+<tr class="even">
+<td>Thu 17 December</td>
+<td>08:30-12:00</td>
+<td><a href="../2026-2027/content/aerosec-case-study-2026-12-17-session.html">Workshop on the partners’ models</a> (Miro): decompose tasks, add human operators, propose scenarios</td>
+</tr>
+<tr class="odd">
+<td>Tue 5 January</td>
+<td>15:30-17:30</td>
+<td><a href="../2026-2027/content/aerosec-case-study-2027-01-05-session.html">Connect to HSI methods</a>: HSI requirements and open questions</td>
+</tr>
+</tbody>
+</table>
+<p>The results of the 17 December workshop are debriefed with the AeroSec modelling team and fed back into their model.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ul>
+<li>AeroSec HSI Plan: study notes. The full HSI Plan (deliverable D5.3.3) is on Moodle.</li>
+<li><a href="https://ntrs.nasa.gov/citations/20210010952">NASA HSI Handbook</a> and the <a href="resources/HSIPrimerVol.1v4.pdf">HSI Primer</a></li>
+<li><a href="https://dhmmasson.github.io/publications/_files/boy2024_PRODECHuman.pdf">PRODEC research paper</a></li>
+</ul>
 
 
 </section>
