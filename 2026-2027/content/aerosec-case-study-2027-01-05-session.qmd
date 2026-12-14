@@ -1,0 +1,22 @@
+---
+title: "AeroSec Case Study"
+description: "Connecting the AeroSec case to the HSI methods seen in the course."
+authors: ["D. Masson", "A. Disdier"]
+date: 2027-01-05
+time: "15:30-17:30"
+sequence: 3
+duration: "2h"
+type: project-session
+---
+
+# AeroSec Case Study: Connect to HSI Methods
+
+## Session Focus
+
+Come back to the [AeroSec case](../project.qmd) with the methods seen since December: scenarios, Safe to Fail, and Modeling & MB-HSI.
+
+## Activities
+
+- Review the feedback from the AeroSec modelling team on the December workshop.
+- Turn your findings into **HSI requirements** with evaluation metrics, and into **open questions** for the project.
+- Identify which parts of the scenario would need **human-in-the-loop simulation** to be evaluated.

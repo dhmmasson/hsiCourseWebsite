@@ -1,6 +1,6 @@
 ---
 title: "HSI Course Website"
-description: "Main welcome page for the ESTIA HSI Course, across all academic year"
+description: "Main welcome page for the ESTIA HSI Course, across all academic years"
 author: 
   - name: Masson Dimitri
     orcid: 0000-0002-7072-3146

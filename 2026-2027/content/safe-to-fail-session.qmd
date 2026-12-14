@@ -1,0 +1,22 @@
+---
+title: "Safe to Fail"
+description: "Exploring safe-to-fail approaches in complex systems."
+authors: ["D. Masson"]
+date: 2027-01-05
+time: "08:30-12:30"
+sequence: 1
+duration: "4h"
+type: class
+---
+
+# Safe to Fail
+
+## Session Overview
+
+Explores how teams can learn from bounded experiments in complex systems, while recognizing uncertainty, monitoring outcomes, and avoiding the assumption that every intervention will have predictable effects.
+
+## Session Objectives
+
+- Explain the purpose of learning-oriented experiments in complex contexts.
+- Distinguish a bounded experiment from an uncontrolled or unmonitored change.
+- Identify what should be observed and learned from an intervention.

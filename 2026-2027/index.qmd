@@ -1,0 +1,37 @@
+---
+title: "Human-System Integration (HSI) Course 2026-2027"
+description: "Syllabus, schedule, project brief, and course resources for the 2026-2027 HSI course."
+---
+
+# Syllabus
+
+## Learning Outcomes
+
+By the end of this course, students will be able to:
+
+- Explain Human-System Integration (HSI) principles and their application to complex systems.
+- Analyze sociotechnical systems and operational contexts using human-centered approaches.
+- Use systems-engineering, ethnographic, scenario-driven, and modeling methods to inform design.
+- Identify human, organizational, and technical considerations in a system design.
+- Communicate a system-level understanding through a rich picture and a written analysis.
+
+## Assessment
+
+- **Morning QCM:** Mandatory multiple-choice quiz at the beginning of each teaching morning; contributes to the final grade.
+- **Final exam:** Individual, pen-and-paper composition on a case history. Students analyze the case, answer questions, and propose analyses or designs using methods from the course. Scheduled for the afternoon of 8 January 2027.
+- **Rich pictures:** Daily paper synthesis and end-of-week synthesis support learning and may inform the final exam.
+
+
+## Course Expectations
+
+- Punctuality is mandatory; attendance is checked early in each class.
+- Bring pen and paper and take notes by hand. Computers and phones are not used during class except for the opening QCM.
+- AI tools are not prohibited, but students are expected to develop and demonstrate their own critical thinking.
+- The final exam is completed on paper without computer support.
+
+## Course Logistics
+
+- Academic year: 2026-2027
+- Course dates: 14-17 December 2026 and 5-8 January 2027
+- [View the schedule](schedule.qmd)
+- [Read the AeroSec project brief](project.qmd)

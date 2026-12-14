@@ -14,18 +14,17 @@ type: project-session
 ### Mission definition review (MDR)
 The MDR examines the proposed requirements, the mission architecture, and the flow down to all functional elements of the mission to ensure that the overall concept is complete, feasible, and consistent with available resources
 
-- Architecture organique de la solution (les éléments abstrait ordinateur, serveur, logiciel) 
-- Les scenarios opérationnels 
+- Organic Architecture of the mission (human and technical elements)
+- Mission scenarios
 
 ### Preliminary Design Review (PDR)
 
-- Task analysis ()
-- Les logiciels retenus ou à developper.
-- Le matériel a acheter
-- le plan de la salle 
-- les feuilles de postes
-- L'évaluation
-
+- Task analysis
+- Software architecture
+- Material to be used
+- Floor plan
+- Workstation sheets
+- Evaluation plan
 
 ## Agenda
 

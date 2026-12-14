@@ -1,0 +1,30 @@
+---
+title: "AeroSec Case Study"
+description: "Workshop on the AeroSec partners' mission-engineering models."
+authors: ["D. Masson", "A. Disdier"]
+date: 2026-12-17
+time: "08:30-12:00"
+sequence: 1
+duration: "3h30"
+type: project-session
+---
+
+# AeroSec Case Study: Workshop on the Partners' Models
+
+## Session Focus
+
+Work in groups, on Miro, on the mission-engineering diagrams of the AeroSec maritime scenario provided by the partner modelling team.
+
+## Activities
+
+- **Decompose** high-level tasks such as "pilot the drone" or "surveil the area" until you can see what the operators actually do.
+- **Classify** each task: situation awareness, decision making or action taking; skill, rule or knowledge based.
+- **Add human operators** where the model leaves blanks (in the drone unit, the maritime patrol aircraft, the C2).
+- **Propose scenarios**: one detailed nominal scenario first, then alternatives if time allows.
+- **List human capability needs** (e.g. what an operator must see to identify a target) and the questions to ask the AeroSec team.
+
+## Output
+
+Your group's Miro board. The results are consolidated and debriefed with the AeroSec modelling team the same afternoon, and fed back into their model.
+
+The session ends with the rich-picture synthesis (12:00-12:30).

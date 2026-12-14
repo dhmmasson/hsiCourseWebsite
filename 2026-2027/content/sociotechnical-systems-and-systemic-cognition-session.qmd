@@ -1,0 +1,26 @@
+---
+title: "Sociotechnical Systems & Systemic Cognition"
+description: "Sociotechnical systems, context, emergence, and systemic cognition."
+authors: ["G.A. Boy"]
+date: 2026-12-15
+time: "08:30-12:30"
+sequence: 1
+duration: "4h"
+type: class
+---
+
+# Sociotechnical Systems & Systemic Cognition
+
+## Session Overview
+
+Examines how people, organizations, technologies, and contexts interact in complex systems. Topics include systems of systems, roles, resources, emergence, contingency management, and systemic cognition as a way to connect procedural activity with system functions and structures.
+
+## Session Objectives
+
+- Identify human, organizational, and technical elements of a sociotechnical system.
+- Explain how context and interactions can contribute to emergent behavior.
+- Relate systemic cognition to the analysis and design of complex systems.
+
+## Case Connection
+
+Use the [AeroSec project brief](../project.qmd) as an initial example, keeping confirmed information distinct from open questions.

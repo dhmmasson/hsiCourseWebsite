@@ -1,0 +1,23 @@
+---
+title: "Final Exam"
+description: "Pen-and-paper final exam for the 2026-2027 HSI course."
+authors: []
+date: 2027-01-08
+time: "14:00-18:00"
+sequence: 1
+duration: "4h"
+type: assessment
+evaluation: "Final assessment"
+---
+
+# Final Exam
+
+## Format
+
+The final exam is completed on paper with pen and without computer support. It is a composition based on a case history.
+
+Students will analyze the case, answer questions, and provide reasoned analyses or design proposals using concepts and methods covered in class. Case-study examples and rich-picture synthesis may inform the exam.
+
+## Materials
+
+No computer support is permitted during the exam. Further exam instructions will be provided in class.

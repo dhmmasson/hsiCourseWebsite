@@ -1,0 +1,21 @@
+---
+title: "Risk-Taking Prevention & Design"
+description: "Risk-taking prevention and design considerations for HSI."
+authors: ["P. Badets"]
+date: 2027-01-07
+time: "08:30-12:30"
+sequence: 1
+duration: "4h"
+type: class
+---
+
+# Risk-Taking Prevention & Design
+
+## Session Overview
+
+Examines risk-taking prevention and design from an HSI perspective.
+
+## Session Objectives
+
+- Consider how design choices relate to risk and human activity.
+- Identify questions for further analysis of risk in a system context.

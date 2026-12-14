@@ -1,0 +1,26 @@
+---
+title: "AeroSec Case Study"
+description: "First case-study session: getting into the AeroSec maritime surveillance case."
+authors: ["D. Masson", "A. Disdier"]
+date: 2026-12-16
+time: "10:30-12:30"
+sequence: 2
+duration: "2h"
+type: project-session
+---
+
+# AeroSec Case Study: Get into the Case
+
+## Session Focus
+
+Build a first shared understanding of the [AeroSec maritime surveillance case](../project.qmd).
+
+## Activities
+
+- Draw a **rich picture** of the situation: people, organizations, drones, aircraft, ships, information flows, tensions.
+- Identify the **stakeholders** and where humans are (and are not yet) represented in the scenario.
+- Sort what you know into **confirmed facts**, **assumptions** and **open questions** for the AeroSec team.
+
+## Preparation
+
+Read the [project brief](../project.qmd) and bring paper and pens.

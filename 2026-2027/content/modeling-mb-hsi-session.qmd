@@ -1,0 +1,22 @@
+---
+title: "Modeling & MB-HSI"
+description: "Model-based methods and digital continuity for Human-System Integration."
+authors: ["S. Vales", "A. Disdier"]
+date: 2027-01-05
+time: "14:00-15:30"
+sequence: 2
+duration: "1h30"
+type: class
+---
+
+# Modeling & MB-HSI
+
+## Session Overview
+
+Positions HSI alongside model-based systems engineering and human factors, with attention to collaboration, iteration, and digital continuity across the development process.
+
+## Session Objectives
+
+- Describe how models can support communication across engineering disciplines.
+- Identify human-system considerations that can be represented in a model.
+- Discuss how model-based work can support iterative HSI.

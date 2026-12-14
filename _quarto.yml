@@ -12,6 +12,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: 2026-2027/index.qmd
+        text: "HSI 2026-2027"
       - href: 2025-2026/index.qmd
         text: "HSI 2025-2026"
   

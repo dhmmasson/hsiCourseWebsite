@@ -1,5 +1,57 @@
 website:
   sidebar:
+    - id: course-2026-2027
+      title: "HSI 2026-2027"
+      style: "docked"
+      contents:
+        - text: "Syllabus"
+          href: 2026-2027/index.qmd
+        - text: "Schedule"
+          href: 2026-2027/schedule.qmd
+        - text: "Resources"
+          href: 2026-2027/resources.qmd
+        - text: "AeroSec project"
+          href: 2026-2027/project.qmd
+        - section: "Course activities"
+          contents:
+            - text: "Morning QCM"
+              href: 2026-2027/content/course-guides/morning-qcm.qmd
+            - text: "Rich-picture synthesis"
+              href: 2026-2027/content/course-guides/rich-picture-synthesis.qmd
+        - section: "Classes & sessions"
+          contents:
+            - text: "HSI introduction & rich pictures"
+              href: 2026-2027/content/hsi-introduction-rich-pictures-session.qmd
+            - text: "Sociotechnical systems & systemic cognition"
+              href: 2026-2027/content/sociotechnical-systems-and-systemic-cognition-session.qmd
+            - text: "Systems engineering introduction"
+              href: 2026-2027/content/systems-engineering-introduction-session.qmd
+            - text: "Concept of Operations"
+              href: 2026-2027/content/concept-of-operations-session.qmd
+            - text: "HSI for Air Traffic Control"
+              href: 2026-2027/content/hsi-for-air-traffic-control-session.qmd
+            - text: "AeroSec case study — 16 December"
+              href: 2026-2027/content/aerosec-case-study-2026-12-16-session.qmd
+            - text: "Ethnographic tools"
+              href: 2026-2027/content/ethnographic-tools-session.qmd
+            - text: "Scenario-Driven Engineering"
+              href: 2026-2027/content/scenario-driven-engineering-session.qmd
+            - text: "AeroSec case study — 17 December"
+              href: 2026-2027/content/aerosec-case-study-2026-12-17-session.qmd
+            - text: "Safe to Fail"
+              href: 2026-2027/content/safe-to-fail-session.qmd
+            - text: "Modeling & MB-HSI"
+              href: 2026-2027/content/modeling-mb-hsi-session.qmd
+            - text: "AeroSec case study — 5 January"
+              href: 2026-2027/content/aerosec-case-study-2027-01-05-session.qmd
+            - text: "Systemic modeling & complexity for HCD"
+              href: 2026-2027/content/systemic-modeling-complexity-hcd-session.qmd
+            - text: "PRODEC & Robot Fleet Management"
+              href: 2026-2027/content/prodec-robot-fleet-management-session.qmd
+            - text: "Risk-Taking Prevention & Design"
+              href: 2026-2027/content/risk-taking-prevention-design-session.qmd
+            - text: "Final exam"
+              href: 2026-2027/content/final-exam-session.qmd
     - id: course-2025-2026
       title: "HSI 2025-2026"
       style: "docked"

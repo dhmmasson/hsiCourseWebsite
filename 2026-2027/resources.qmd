@@ -1,0 +1,20 @@
+---
+title: "Resources"
+description: "Core HSI readings and course resources for 2026-2027."
+---
+
+## Core HSI Readings
+
+- [NASA Human Systems Integration Handbook (2021)](https://ntrs.nasa.gov/citations/20210010952): core reference for HSI principles and lifecycle integration.
+- [HSI Primer](resources/HSIPrimerVol.1v4.pdf): introduction to Human-System Integration principles and practices.
+- [Human Readiness Level (HRL) standard](resources/HRL.pdf): reference for considering human readiness during system development.
+
+## Methods and Tools
+
+- [Ingescape Circle](https://ingescape.com/circle/): collaborative environment for software projects, digital twins, and simulations.
+- [PRODEC research paper](https://dhmmasson.github.io/publications/_files/boy2024_PRODECHuman.pdf): background on the PRODEC method.
+
+## AeroSec Project Materials
+
+- [AeroSec project brief](project.qmd): the project, the maritime surveillance scenario and the HSI focus.
+- The partners' mission-engineering diagrams are shared in class on the Miro board for the 17 December workshop.

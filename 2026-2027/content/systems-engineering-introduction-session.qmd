@@ -1,0 +1,26 @@
+---
+title: "Systems Engineering Introduction"
+description: "Introduction to systems engineering and its relationship to HSI."
+authors: ["A. Disdier"]
+date: 2026-12-15
+time: "14:00-16:00"
+sequence: 2
+duration: "2h"
+type: class
+---
+
+# Systems Engineering Introduction
+
+## Session Overview
+
+Introduces systems engineering as a lifecycle-oriented way to frame a system, its needs, boundaries, stakeholders, and interactions. The session places HSI within that broader engineering process.
+
+## Session Objectives
+
+- Describe the purpose of systems engineering across a system lifecycle.
+- Distinguish a system's needs and context from a proposed solution.
+- Identify where human and organizational considerations belong in systems work.
+
+## Case Connection
+
+Apply the discussion to the currently available information in the [AeroSec project brief](../project.qmd); record uncertainties instead of filling them with assumptions.

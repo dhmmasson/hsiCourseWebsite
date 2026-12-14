@@ -1,0 +1,22 @@
+---
+title: "Scenario-Driven Engineering"
+description: "Scenario-based methods for exploring system use and design alternatives."
+authors: ["D. Masson"]
+date: 2026-12-16
+time: "16:00-18:00"
+sequence: 4
+duration: "2h"
+type: class
+---
+
+# Scenario-Driven Engineering
+
+## Session Overview
+
+Introduces scenarios as a way to make future use concrete early in design. Scenarios help teams explore contexts, actors, goals, actions, resources, and possible consequences before settling on a solution.
+
+## Session Objectives
+
+- Explain why scenarios are useful for complex, ill-defined design problems.
+- Distinguish descriptions of current situations from proposed future situations.
+- Use scenarios to expose assumptions, design trade-offs, and questions for further analysis.

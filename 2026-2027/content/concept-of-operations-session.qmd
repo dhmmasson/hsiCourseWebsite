@@ -1,0 +1,26 @@
+---
+title: "Concept of Operations (CONOPS)"
+description: "Using a Concept of Operations to describe a system in its operational context."
+authors: ["D. Masson"]
+date: 2026-12-15
+time: "16:00-18:00"
+sequence: 3
+duration: "2h"
+type: class
+---
+
+# Concept of Operations (CONOPS)
+
+## Session Overview
+
+Introduces the Concept of Operations as a shared description of the intended system, its users, operating context, needs, and broad usage. A CONOPS helps stakeholders reason about the problem before committing to detailed design.
+
+## Session Objectives
+
+- Explain the role of a CONOPS in systems engineering and HSI.
+- Identify the questions a CONOPS should answer about users and context.
+- Distinguish operational intent from unconfirmed implementation details.
+
+## Case Connection
+
+Use the [AeroSec project brief](../project.qmd) as a starting point and note which information is still needed before a project-specific CONOPS can be completed.

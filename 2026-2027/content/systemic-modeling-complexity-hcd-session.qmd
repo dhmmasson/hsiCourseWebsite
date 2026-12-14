@@ -1,0 +1,22 @@
+---
+title: "Systemic Modeling & Complexity for Human-Centered Design"
+description: "Systemic modeling and complexity concepts for human-centered design."
+authors: ["G. Garcia"]
+date: 2027-01-06
+time: "08:30-12:30"
+sequence: 1
+duration: "4h"
+type: class
+---
+
+# Systemic Modeling & Complexity for Human-Centered Design
+
+## Session Overview
+
+Introduces complexity and systemic modeling as ways to build an operational perspective on a desired system. The session examines how intentions, context, and project framing influence design.
+
+## Session Objectives
+
+- Describe why complex systems require attention to context and relationships.
+- Use systemic modeling to make aspects of a design problem discussable.
+- Connect human-centered design questions with a system-level view.

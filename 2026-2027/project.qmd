@@ -1,0 +1,62 @@
+---
+title: "Course Project: AeroSec Maritime Surveillance Case"
+description: "HSI case study based on the AeroSec European defence cloud project and its maritime surveillance scenario."
+type: project
+---
+
+# Course Project: AeroSec Maritime Surveillance Case
+
+## The AeroSec Project
+
+AeroSec is a European project (EU Digital Europe Programme, Grant Agreement No. 101168171) that is building a **European defence cloud**: a secure, sovereign and interoperable multicloud platform on which nations and industry can co-design defence programmes. It brings together industrial partners (Dassault Systèmes, Dassault Aviation, Airbus, Indra, Leonardo, Cefriel, Outscale) and universities (TU Delft, KTU, ESTIA, ISAE-SUPAERO, Helmut Schmidt University, Linköping University).
+
+The platform has to deal with three challenges:
+
+- **Security:** classified data, with each country applying its own security rules.
+- **Interoperability:** different tools, data models and workflows across organizations.
+- **Collaboration:** moving from exchanging data to real collaborative work.
+
+ESTIA's FlexTech chair and ISAE-SUPAERO are in charge of **Human Systems Integration (HSI)** in the project.
+
+## The Case: Maritime Surveillance and Defence
+
+The demonstrator is a maritime scenario. Two patrol drones, a maritime patrol aircraft (MPA) and a command and control centre (C2) watch an area at sea and deal with a threat. The scenario has four phases:
+
+1. **Surveillance:** monitor the area, manage sensors, keep a shared picture of the situation.
+2. **Threat detection:** detect, classify, correlate and assess a contact.
+3. **Neutralization:** select an effect, keep authority, execute an approved action.
+4. **Assessment:** verify the effects, re-plan, recover the assets.
+
+A partner team has modelled this scenario as mission-engineering diagrams. At the top level no humans appear: they show up one level down, in the drone unit (a communication and control system, two pilots, a mission leader and two drones). The MPA and the C2 are modelled as plain entities, and some tasks (for example "pilot the drone" or "surveil the area") are still too high-level to tell what the operators actually do.
+
+## HSI Focus
+
+Your job is to bring the humans into this system of systems. Typical questions:
+
+- **Authority and responsibility:** who authorizes an engagement, who can override?
+- **Workload:** can a pilot follow two telemetry feeds and the radio at the same time?
+- **Decisions under time pressure:** does the right information reach the right person at the right time?
+- **Human-machine teaming:** which new human roles appear with increasingly autonomous drones?
+
+For each task in the scenario, ask:
+
+- Is it **situation awareness**, **decision making** or **action taking**?
+- Is it **skill**, **rule** or **knowledge** based (Rasmussen)? Decision and knowledge-based tasks are the first candidates for decomposition.
+- What **information** and **capabilities** does the operator need (knowledge of the area, recognising friend or foe, etc.)?
+
+Work on **one detailed nominal scenario** first. Explore alternatives and degraded cases (low battery, loss of link…) only once the nominal case is complete.
+
+## Case-Study Sessions
+
+| Date | Time | Focus |
+|------|------|-------|
+| Wed 16 December | 10:30-12:30 | [Get into the case](content/aerosec-case-study-2026-12-16-session.qmd): rich picture of the situation, stakeholders, facts vs. assumptions vs. open questions |
+| Thu 17 December | 08:30-12:00 | [Workshop on the partners' models](content/aerosec-case-study-2026-12-17-session.qmd) (Miro): decompose tasks, add human operators, propose scenarios |
+| Tue 5 January | 15:30-17:30 | [Connect to HSI methods](content/aerosec-case-study-2027-01-05-session.qmd): HSI requirements and open questions |
+
+The results of the 17 December workshop are debriefed with the AeroSec modelling team and fed back into their model.
+
+## References
+
+- [NASA HSI Handbook](https://ntrs.nasa.gov/citations/20210010952) and the [HSI Primer](resources/HSIPrimerVol.1v4.pdf)
+- [PRODEC research paper](https://dhmmasson.github.io/publications/_files/boy2024_PRODECHuman.pdf)

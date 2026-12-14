@@ -1,0 +1,27 @@
+---
+title: "Schedule"
+description: "Schedule of the HSI course sessions for 2026-2027."
+listing:
+  contents: content/*.qmd
+  type: table
+  fields: [date, time, sequence, title, authors, duration, type]
+  field-display-names:
+    date: "Date"
+    time: "Time"
+    sequence: "#"
+    title: "Session"
+    authors: "Instructor(s)"
+    duration: "Duration"
+    type: "Session type"
+  sort:
+    - date
+    - sequence
+---
+
+# Schedule
+
+All times are local course times.
+
+Each teaching morning begins at 08:30 with a **mandatory QCM** based on material from previous class days; it counts toward the final grade. The QCMs of Tuesday 15 December and Tuesday 5 January are on the **HSI Plan**. An additional QCM closes the day on Wednesday 6 January (17:30-18:00).
+
+At the end of each teaching day (17:30-18:00, or 12:00-12:30 on Thursday 17 December, 17:00-17:30 on Wednesday 6 January), students make a paper rich-picture synthesis. Selected examples are collected and shared at the next class; a broader synthesis is expected at the end of each course week. Rich pictures may also be used in the final exam. See the [QCM instructions](content/course-guides/morning-qcm.qmd) and [rich-picture instructions](content/course-guides/rich-picture-synthesis.qmd).

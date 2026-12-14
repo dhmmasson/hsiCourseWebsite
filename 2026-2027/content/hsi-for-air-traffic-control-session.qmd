@@ -1,0 +1,22 @@
+---
+title: "HSI for Air Traffic Control"
+description: "Air traffic control as an example for HSI and sociotechnical system analysis."
+authors: ["A. Disdier"]
+date: 2026-12-16
+time: "08:30-10:30"
+sequence: 1
+duration: "2h"
+type: class
+---
+
+# HSI for Air Traffic Control
+
+## Session Overview
+
+Uses air traffic control as an example of a complex sociotechnical system. The session illustrates how operational context, human activity, organizational arrangements, and technology inform HSI.
+
+## Session Objectives
+
+- Recognize interactions between system context and system behavior.
+- Identify HSI questions that can be explored through a real-world case.
+- Relate case observations to the methods introduced in the course.

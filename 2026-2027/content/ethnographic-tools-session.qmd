@@ -1,0 +1,22 @@
+---
+title: "Ethnographic Tools"
+description: "Ethnographic and ergonomic methods for understanding activity and context."
+authors: ["D. Masson"]
+date: 2026-12-16
+time: "14:00-16:00"
+sequence: 3
+duration: "2h"
+type: class
+---
+
+# Ethnographic Tools
+
+## Session Overview
+
+Introduces methods for understanding human activity in its real context, including observation, semi-structured interviews, and questionnaires. The session distinguishes prescribed tasks from actual activity and considers how evidence can inform design.
+
+## Session Objectives
+
+- Explain the difference between prescribed work and actual activity.
+- Select an appropriate method for collecting contextual information.
+- Relate field evidence to user-centered design decisions.
