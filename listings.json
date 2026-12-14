@@ -1,5 +1,33 @@
 [
   {
+    "listing": "/2026-2027/schedule.html",
+    "items": [
+      "/2026-2027/content/hsi-introduction-rich-pictures-session.html",
+      "/2026-2027/content/sociotechnical-systems-and-systemic-cognition-session.html",
+      "/2026-2027/content/systems-engineering-introduction-session.html",
+      "/2026-2027/content/concept-of-operations-session.html",
+      "/2026-2027/content/hsi-for-air-traffic-control-session.html",
+      "/2026-2027/content/aerosec-case-study-2026-12-16-session.html",
+      "/2026-2027/content/ethnographic-tools-session.html",
+      "/2026-2027/content/scenario-driven-engineering-session.html",
+      "/2026-2027/content/aerosec-case-study-2026-12-17-session.html",
+      "/2026-2027/content/safe-to-fail-session.html",
+      "/2026-2027/content/modeling-mb-hsi-session.html",
+      "/2026-2027/content/aerosec-case-study-2027-01-05-session.html",
+      "/2026-2027/content/systemic-modeling-complexity-hcd-session.html",
+      "/2026-2027/content/prodec-robot-fleet-management-session.html",
+      "/2026-2027/content/risk-taking-prevention-design-session.html",
+      "/2026-2027/content/final-exam-session.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/2025-2026/index.html",
+      "/2026-2027/index.html"
+    ]
+  },
+  {
     "listing": "/2025-2026/schedule.html",
     "items": [
       "/2025-2026/content/hsi-introduction-project-presentation.html",
@@ -28,12 +56,6 @@
       "/2025-2026/content/qcm.html",
       "/2025-2026/content/risk-taking-prevention-design.html",
       "/2025-2026/content/training-in-hsi.html"
-    ]
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/2025-2026/index.html"
     ]
   }
 ]
