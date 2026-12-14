@@ -8,3 +8,5 @@ description: "Instructions for the mandatory opening multiple-choice quiz."
 A mandatory multiple-choice quiz (QCM) begins each teaching morning. Questions are based on material from the preceding course days. The QCM counts toward the final grade.
 
 The QCM is the only planned use of phones or computers during class. Students should be punctual and ready to begin at the start of the morning session.
+
+The QCMs of Tuesday 15 December and Tuesday 5 January are on the AeroSec HSI Plan: see the [study notes](../../aerosec-hsi-plan-notes.qmd).

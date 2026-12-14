@@ -1,0 +1,57 @@
+---
+title: "AeroSec HSI Plan: Study Notes"
+description: "Key ideas of the AeroSec Human Systems Integration Plan, to prepare the HSI Plan QCMs."
+---
+
+# AeroSec HSI Plan: Study Notes
+
+These notes summarise the **Human Systems Integration Plan for AeroSec** (deliverable D5.3.3). The full document is on **Moodle**. The QCMs of **Tuesday 15 December** and **Tuesday 5 January** are on the HSI Plan. Read these notes together with the [project page](project.qmd), which describes the scenario, the agents and the human roles.
+
+## What HSI does in AeroSec
+
+HSI brings human, technical and organizational considerations into engineering decisions all along the development of the Eurosentinel demonstrator. An HSI lead, a core team and focal points work with mission and system-of-systems engineering, systems engineering, component engineering and programme management. What HSI finds feeds the models, requirements, risk management, interfaces, procedures and training.
+
+## The HSI lifecycle
+
+- **Phase A:** set up and train the team, make contacts, agree on common modelling and review practices.
+- **Phase B:** model the current situation (**AS-IS**), identify issues, and use **PRODEC** to develop and compare future designs (**TO-BE**).
+- **Early Phase C:** refine components and interfaces; prepare mock-ups, executable scenarios and first evaluations.
+
+## Six HSI domains
+
+Each scenario is looked at from six complementary angles: **Human Factors Engineering**, **Operations**, **Maintainability and Supportability**, **Safety**, **Manpower and Personnel**, and **Training**.
+
+## AUTOS
+
+Look at the **A**rtifact, **U**ser, **T**ask, **O**rganization and **S**ituation together. A late status update, for instance, involves an interface (artifact), an operator (user), a coordination task, several organizations, and a degraded situation.
+
+## Procedural and declarative (PRODEC)
+
+- The **procedural** view describes *how work unfolds*: tasks, decisions, communications, sequences. Example: "the crew sends its tactical picture to C2".
+- The **declarative** view describes *who and what exists*: agents, functions, resources, interfaces, authority relationships. Example: "the MPA has a tactical data link".
+
+PRODEC starts from the procedural view, so the mission shapes the architecture rather than the reverse.
+
+## Task and activity
+
+A **task** is the work as prescribed. An **activity** is what people actually do in context. A late message can create extra clarification and coordination work that the planned sequence did not foresee. Simulation is where this gap becomes visible.
+
+## Traceability and assumptions
+
+Link every HSI concern to a scenario phase, the actors, the functions, the system elements, and a candidate requirement or metric. Label each model element as **current project input**, **working assumption**, **to be determined**, or **alternative configuration**. Compare AS-IS and TO-BE with the same scenarios and the same metrics.
+
+## Validation, step by step
+
+Evaluation grows with the maturity of the design: operational model reviews and tabletop walkthroughs, then interface and procedure walkthroughs, **human-in-the-loop simulation**, tests under degraded conditions, and finally integrated evaluation. The first focus is on representative C2 and MPA personnel.
+
+## Measures, criteria, metrics
+
+- A **measure** is observed or calculated (e.g. number of missed acknowledgements).
+- A **criterion** compares measures with the expected performance (e.g. critical messages acknowledged in time).
+- A **metric** combines criteria into a broad dimension. AeroSec uses three: **Task Achievement**, **Resources Consumption** and **Risk Management**.
+
+**Systemic** indicators look at coordination across agents (handovers, information coherence, authority integrity). **Cognitive** indicators look at individuals: attention, situation awareness, workload, supervision of automation. Actual performance, workload and acceptance thresholds can only be established with representative human-in-the-loop evaluation.
+
+## The plan's HSI priorities
+
+Clear authority · shared situation awareness · visible automation modes · manageable workload · acknowledged communications · decision support that shows uncertainty · error recovery · training for degraded conditions.

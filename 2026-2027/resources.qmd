@@ -17,4 +17,5 @@ description: "Core HSI readings and course resources for 2026-2027."
 ## AeroSec Project Materials
 
 - [AeroSec project brief](project.qmd): the project, the maritime surveillance scenario and the HSI focus.
+- [AeroSec HSI Plan: study notes](aerosec-hsi-plan-notes.qmd). The full HSI Plan (D5.3.3) is on Moodle.
 - The partners' mission-engineering diagrams are shared in class on the Miro board for the 17 December workshop.

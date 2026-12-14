@@ -12,6 +12,8 @@ website:
           href: 2026-2027/resources.qmd
         - text: "AeroSec project"
           href: 2026-2027/project.qmd
+        - text: "AeroSec HSI Plan: study notes"
+          href: 2026-2027/aerosec-hsi-plan-notes.qmd
         - section: "Course activities"
           contents:
             - text: "Morning QCM"

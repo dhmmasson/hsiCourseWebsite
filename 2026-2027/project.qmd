@@ -1,6 +1,6 @@
 ---
 title: "Course Project: AeroSec Maritime Surveillance Case"
-description: "HSI case study based on the AeroSec European defence cloud project and its maritime surveillance scenario."
+description: "HSI case study based on the AeroSec European defence cloud project and its Eurosentinel maritime surveillance demonstrator."
 type: project
 ---
 
@@ -8,43 +8,77 @@ type: project
 
 ## The AeroSec Project
 
-AeroSec is a European project (EU Digital Europe Programme, Grant Agreement No. 101168171) that is building a **European defence cloud**: a secure, sovereign and interoperable multicloud platform on which nations and industry can co-design defence programmes. It brings together industrial partners (Dassault Systèmes, Dassault Aviation, Airbus, Indra, Leonardo, Cefriel, Outscale) and universities (TU Delft, KTU, ESTIA, ISAE-SUPAERO, Helmut Schmidt University, Linköping University).
+AeroSec is a European project (EU Digital Europe Programme, Grant Agreement No. 101168171) that contributes to a **European Defence Cloud**: secure, sovereign and interoperable means for nations and industry to design defence systems together. Multi-country defence programmes need partners with different security rules, tools and data models to work on the same system of systems.
 
-The platform has to deal with three challenges:
+The industrial consortium includes Airbus Defence and Space (Germany and Spain), Cefriel, Dassault Aviation, Indra, Leonardo, Dassault Systèmes and 3DS Outscale, working with universities (TU Delft, KTU, ESTIA, ISAE-SUPAERO, Helmut Schmidt University, Linköping University).
 
-- **Security:** classified data, with each country applying its own security rules.
-- **Interoperability:** different tools, data models and workflows across organizations.
-- **Collaboration:** moving from exchanging data to real collaborative work.
+| Term | What it refers to |
+|------|-------------------|
+| **AeroSec** | The collaborative engineering project. |
+| **HSMP** | The High Security Multicloud Platform, where partners collaborate in secure Common Working Environments (CWEs). |
+| **Eurosentinel** | The demonstrator engineered on that platform: the system of interest of our case. |
+| **European Defence Cloud (EDC)** | The wider strategic goal of sovereign, secure, interoperable defence-cloud capabilities in Europe. |
 
-ESTIA's FlexTech chair and ISAE-SUPAERO are in charge of **Human Systems Integration (HSI)** in the project.
+## Eurosentinel: the MBSE Demonstrator
 
-## The Case: Maritime Surveillance and Defence
+AeroSec builds three demonstrators of the platform: distributed identity and access management, multicloud services, and **digital engineering with model-based systems engineering (MBSE)**. The third one, Eurosentinel, is our case. It models a maritime surveillance and protection mission, using Dassault Systèmes tools (CATIA Magic for mission and architecture models, CATIA for 3D mock-ups). Students from several European universities work on it, using no restricted data.
 
-The demonstrator is a maritime scenario. Two patrol drones, a maritime patrol aircraft (MPA) and a command and control centre (C2) watch an area at sea and deal with a threat. The scenario has four phases:
+![3D mock-up from the AeroSec MBSE demonstrator (DS Sentinel, CATIA 3DEXPERIENCE)](resources/ds-sentinel.jpg){fig-alt="Cut-away 3D model of a surveillance aircraft with a radar dish in the nose"}
 
-1. **Surveillance:** monitor the area, manage sensors, keep a shared picture of the situation.
-2. **Threat detection:** detect, classify, correlate and assess a contact.
-3. **Neutralization:** select an effect, keep authority, execute an approved action.
-4. **Assessment:** verify the effects, re-plan, recover the assets.
+The model describes who does what, with which information and under whose authority, so that teams can compare designs and evaluate how humans and machines coordinate. It is at the concept and demonstration stage.
 
-A partner team has modelled this scenario as mission-engineering diagrams. At the top level no humans appear: they show up one level down, in the drone unit (a communication and control system, two pilots, a mission leader and two drones). The MPA and the C2 are modelled as plain entities, and some tasks (for example "pilot the drone" or "surveil the area") are still too high-level to tell what the operators actually do.
+ESTIA (FlexTech chair) and ISAE-SUPAERO lead **Human Systems Integration (HSI)** in the project, with an HSI Plan that the [study notes](aerosec-hsi-plan-notes.qmd) summarise.
+
+## The Maritime Reference Scenario
+
+### Seven operational agents
+
+| Agent | Role in the scenario |
+|-------|----------------------|
+| **Airbase** | Readiness, maintenance, launch, recovery and rotation of assets (the exact launch and recovery set-up is still open). |
+| **Maritime Patrol Aircraft (MPA)** | Carries the flight crew and the drone operators, fuses sensor data, reports to C2 and supervises the drones. |
+| **C2 node** | Analyses the MPA's information, consolidates assessments and sends decisions back. Holds final engagement authority. |
+| **Drone 1** | The effector, a one-way drone supervised from the MPA and used only with human authorization. |
+| **Drone 2** | Intelligence, surveillance and reconnaissance (ISR): tracking, visual confirmation, damage assessment. |
+| **Commercial vessel** | The civilian ship that may be affected; it reports its status and receives warnings or instructions. |
+| **Threat** | An external contact whose identity and intent are uncertain at first. |
+
+The main information chain runs: drone and MPA sensors → MPA tactical picture → C2 assessment and decision → MPA supervision of the drones.
+
+### Four phases
+
+| Phase | What happens | HSI issue |
+|-------|--------------|-----------|
+| **1. Surveillance** | The MPA fuses its own and the drones' sensor data and shares the tactical picture with C2. | Vigilance drops during long automated phases; operators need to see the mode and mission status. |
+| **2. Threat detection** | The MPA and drones detect and report a possible threat; C2 reviews identity, confidence and severity. | Tell *probable* from *confirmed*; show the source, time and uncertainty of each piece of information. |
+| **3. Neutralization** | C2 decides; MPA operators supervise the assigned drone. | Keep "preliminary tasking" and "final authorization" clearly distinct, in the interface and in people's heads. |
+| **4. Assessment** | The MPA and the remaining drone collect evidence of the outcome for C2 (Battle Damage Assessment). | Flag missing or uncertain evidence before C2 closes the mission. |
+
+### Three variants
+
+- **Nominal:** communications and drones work as expected; tests the baseline tasks, roles and handovers.
+- **Off-nominal:** degraded but manageable (late messages, conflicting data, ambiguous classification); tests adaptation, shared situation awareness and recovery.
+- **Emergency:** time- or safety-critical (loss of drone control, immediate abort); tests authority, meaningful human control and safety barriers under pressure.
+
+### Human roles
+
+- **C2:** Mission Commander (overall oversight, escalation), C2 Commander (immediate operational decisions), Battle Manager (operational picture, resources), Identification Analyst, Intelligence Analyst, Tactical Data Link Manager (communications, receipt of critical messages). The boundary of authority between the two commanders is not settled yet.
+- **MPA:** pilot and copilot (flight safety), sensor drone operator (Drone 2), effector drone operator (Drone 1), Tactical Data Link Manager, and possibly an identification or sensor analyst. Having two separate drone operators is a working assumption.
+- **Airbase:** readiness, maintenance, logistics, launch and recovery personnel, outside the current real-time analysis.
+- **Commercial vessel:** captain and crew, who need information they can act on as civilians.
+- **Machine support:** C2 displays, databases and decision support; MPA mission displays and data links; drone navigation, sensors, telemetry and health monitoring.
 
 ## HSI Focus
 
-Your job is to bring the humans into this system of systems. Typical questions:
-
-- **Authority and responsibility:** who authorizes an engagement, who can override?
-- **Workload:** can a pilot follow two telemetry feeds and the radio at the same time?
-- **Decisions under time pressure:** does the right information reach the right person at the right time?
-- **Human-machine teaming:** which new human roles appear with increasingly autonomous drones?
-
-For each task in the scenario, ask:
+Your job is to bring the humans into this system of systems. For each task in the scenario, ask:
 
 - Is it **situation awareness**, **decision making** or **action taking**?
 - Is it **skill**, **rule** or **knowledge** based (Rasmussen)? Decision and knowledge-based tasks are the first candidates for decomposition.
 - What **information** and **capabilities** does the operator need (knowledge of the area, recognising friend or foe, etc.)?
 
-Work on **one detailed nominal scenario** first. Explore alternatives and degraded cases (low battery, loss of link…) only once the nominal case is complete.
+Keep in mind the plan's recurring priorities: clear authority, shared situation awareness, visible automation modes, manageable workload, acknowledged communications, decision support that shows uncertainty, error recovery, and training for degraded conditions.
+
+Work on **one detailed nominal scenario** first. Explore off-nominal and emergency variants only once the nominal case is complete.
 
 ## Case-Study Sessions
 
@@ -58,5 +92,6 @@ The results of the 17 December workshop are debriefed with the AeroSec modelling
 
 ## References
 
+- [AeroSec HSI Plan: study notes](aerosec-hsi-plan-notes.qmd). The full HSI Plan (deliverable D5.3.3) is on Moodle.
 - [NASA HSI Handbook](https://ntrs.nasa.gov/citations/20210010952) and the [HSI Primer](resources/HSIPrimerVol.1v4.pdf)
 - [PRODEC research paper](https://dhmmasson.github.io/publications/_files/boy2024_PRODECHuman.pdf)
