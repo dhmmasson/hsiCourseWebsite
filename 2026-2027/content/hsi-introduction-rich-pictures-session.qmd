@@ -26,6 +26,8 @@ Introduces Human-System Integration, the NASA HSI Handbook, and the course's new
 
 ![Introduction Slides](../resources/HSI-Intro-20261214.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
 
+![Nasa HSI Handbook Slides](../resources/nasa_handbook_slides.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
+
 ## Preparation & Readings
 
 - [NASA Human Systems Integration Handbook](https://ntrs.nasa.gov/citations/20210010952)

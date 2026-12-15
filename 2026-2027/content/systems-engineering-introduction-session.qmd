@@ -21,6 +21,11 @@ Introduces systems engineering as a lifecycle-oriented way to frame a system, it
 - Distinguish a system's needs and context from a proposed solution.
 - Identify where human and organizational considerations belong in systems work.
 
+## Slides
+
+![Systems Engineering Introduction Slides](../resources/cours_intro_is_2027.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
+
+
 ## Case Connection
 
 Apply the discussion to the currently available information in the [AeroSec project brief](../project.qmd); record uncertainties instead of filling them with assumptions.
