@@ -92,7 +92,7 @@
     "href": "2026-2027/content/systems-engineering-introduction-session.html",
     "title": "Systems Engineering Introduction",
     "section": "",
-    "text": "Introduces systems engineering as a lifecycle-oriented way to frame a system, its needs, boundaries, stakeholders, and interactions. The session places HSI within that broader engineering process.\n\n\n\n\nDescribe the purpose of systems engineering across a system lifecycle.\nDistinguish a system’s needs and context from a proposed solution.\nIdentify where human and organizational considerations belong in systems work.\n\n\n\n\nApply the discussion to the currently available information in the AeroSec project brief; record uncertainties instead of filling them with assumptions.",
+    "text": "Introduces systems engineering as a lifecycle-oriented way to frame a system, its needs, boundaries, stakeholders, and interactions. The session places HSI within that broader engineering process.\n\n\n\n\nDescribe the purpose of systems engineering across a system lifecycle.\nDistinguish a system’s needs and context from a proposed solution.\nIdentify where human and organizational considerations belong in systems work.\n\n\n\n\n\n\n\nSystems Engineering Introduction Slides\n\n\n\n\n\nApply the discussion to the currently available information in the AeroSec project brief; record uncertainties instead of filling them with assumptions.",
     "crumbs": [
       "Home",
       "Classes & sessions",
@@ -117,6 +117,18 @@
     "title": "Systems Engineering Introduction",
     "section": "",
     "text": "Describe the purpose of systems engineering across a system lifecycle.\nDistinguish a system’s needs and context from a proposed solution.\nIdentify where human and organizational considerations belong in systems work.",
+    "crumbs": [
+      "Home",
+      "Classes & sessions",
+      "Systems engineering introduction"
+    ]
+  },
+  {
+    "objectID": "2026-2027/content/systems-engineering-introduction-session.html#slides",
+    "href": "2026-2027/content/systems-engineering-introduction-session.html#slides",
+    "title": "Systems Engineering Introduction",
+    "section": "",
+    "text": "Systems Engineering Introduction Slides",
     "crumbs": [
       "Home",
       "Classes & sessions",
@@ -260,7 +272,7 @@
     "href": "2026-2027/content/hsi-for-air-traffic-control-session.html",
     "title": "HSI for Air Traffic Control",
     "section": "",
-    "text": "Uses air traffic control as an example of a complex sociotechnical system. The session illustrates how operational context, human activity, organizational arrangements, and technology inform HSI.\n\n\n\n\nRecognize interactions between system context and system behavior.\nIdentify HSI questions that can be explored through a real-world case.\nRelate case observations to the methods introduced in the course.",
+    "text": "Uses air traffic control as an example of a complex sociotechnical system. The session illustrates how operational context, human activity, organizational arrangements, and technology inform HSI.\n\n\n\n\nRecognize interactions between system context and system behavior.\nIdentify HSI questions that can be explored through a real-world case.\nRelate case observations to the methods introduced in the course.\n\n\n\n\n\n\n\nATC Slides",
     "crumbs": [
       "Home",
       "Classes & sessions",
@@ -285,6 +297,18 @@
     "title": "HSI for Air Traffic Control",
     "section": "",
     "text": "Recognize interactions between system context and system behavior.\nIdentify HSI questions that can be explored through a real-world case.\nRelate case observations to the methods introduced in the course.",
+    "crumbs": [
+      "Home",
+      "Classes & sessions",
+      "HSI for Air Traffic Control"
+    ]
+  },
+  {
+    "objectID": "2026-2027/content/hsi-for-air-traffic-control-session.html#slides",
+    "href": "2026-2027/content/hsi-for-air-traffic-control-session.html#slides",
+    "title": "HSI for Air Traffic Control",
+    "section": "",
+    "text": "ATC Slides",
     "crumbs": [
       "Home",
       "Classes & sessions",
@@ -380,7 +404,7 @@
     "href": "2026-2027/content/hsi-introduction-rich-pictures-session.html",
     "title": "HSI Introduction, NASA HSI Handbook & Rich Pictures",
     "section": "",
-    "text": "Introduces Human-System Integration, the NASA HSI Handbook, and the course’s new AeroSec case. The session also introduces the rich picture as a way to express a learner’s understanding of a system and its relationships.\n\n\n\n\nDescribe the purpose of HSI in systems engineering.\nLocate the NASA HSI Handbook and identify it as a course reference.\nExplain the purpose and expectations of the course’s rich-picture activity.\nPresent the AeroSec case study.\n\n\n\n\n\n\n\nIntroduction Slides\n\n\n\n\n\n\nNASA Human Systems Integration Handbook\nHSI Primer\nRich-picture synthesis instructions\n\n\n\n\nBring paper and pens for note-taking and the rich-picture activity.",
+    "text": "Introduces Human-System Integration, the NASA HSI Handbook, and the course’s new AeroSec case. The session also introduces the rich picture as a way to express a learner’s understanding of a system and its relationships.\n\n\n\n\nDescribe the purpose of HSI in systems engineering.\nLocate the NASA HSI Handbook and identify it as a course reference.\nExplain the purpose and expectations of the course’s rich-picture activity.\nPresent the AeroSec case study.\n\n\n\n\n\n\n\nIntroduction Slides\n\n\n\n\n\nNasa HSI Handbook Slides\n\n\n\n\n\n\nNASA Human Systems Integration Handbook\nHSI Primer\nRich-picture synthesis instructions\n\n\n\n\nBring paper and pens for note-taking and the rich-picture activity.",
     "crumbs": [
       "Home",
       "Classes & sessions",
@@ -416,7 +440,7 @@
     "href": "2026-2027/content/hsi-introduction-rich-pictures-session.html#slides",
     "title": "HSI Introduction, NASA HSI Handbook & Rich Pictures",
     "section": "",
-    "text": "Introduction Slides",
+    "text": "Introduction Slides\n\n\n\n\n\nNasa HSI Handbook Slides",
     "crumbs": [
       "Home",
       "Classes & sessions",
