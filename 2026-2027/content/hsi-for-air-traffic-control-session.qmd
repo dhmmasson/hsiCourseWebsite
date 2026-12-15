@@ -20,3 +20,7 @@ Uses air traffic control as an example of a complex sociotechnical system. The s
 - Recognize interactions between system context and system behavior.
 - Identify HSI questions that can be explored through a real-world case.
 - Relate case observations to the methods introduced in the course.
+
+## Slides
+
+![ATC Slides](../resources/cours_rvt_2027_estia.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
