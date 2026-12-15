@@ -13,14 +13,184 @@ type: class
 
 ## Session Overview
 
-Introduces the Concept of Operations as a shared description of the intended system, its users, operating context, needs, and broad usage. A CONOPS helps stakeholders reason about the problem before committing to detailed design.
+A Concept of Operations (ConOps) describes how a system will be used in the world: by whom, for what, in which environment, and how it changes the organisations around it. In this session you find out what people actually mean by "ConOps". First you collect definitions. Then you take one real ConOps document apart.
+
+You work **in pairs**, in **one frame** of the [Miro board](https://miro.com/app/board/uXjVECzDfCs=/?share_link_id=964498309322). Each frame reads from top to bottom, one area per step, with the instructions inside each area. In stickies, **keep the label and write after the colon**. Type table answers directly in the cells.
 
 ## Session Objectives
 
-- Explain the role of a CONOPS in systems engineering and HSI.
-- Identify the questions a CONOPS should answer about users and context.
-- Distinguish operational intent from unconfirmed implementation details.
+- Explain what a ConOps is and why it exists, in your own words.
+- Tell a ConOps (organisation level) from an OpsCon (one system, user level).
+- Analyse a real ConOps: who wrote it, who reads it, when in the life cycle, in what form, and which humans it describes or leaves out.
+- Say what a ConOps must contain to support Human-Systems Integration (HSI).
 
-## Case Connection
+## Plan of the session
 
-Use the [AeroSec project brief](../project.qmd) as a starting point and note which information is still needed before a project-specific CONOPS can be completed.
+| Step | Duration | Where on your frame |
+|---|---|---|
+| Start: pick a frame, "Before" sticky | 5 min | Header and area 0 |
+| Part 1. Video | 25 min | Area 1 |
+| Part 2. Definitions | 25 min | Area 2 |
+| Part 3. Find a real ConOps | 10 min | Area 3 and the Corpus register |
+| Part 4. Analyse it as a mind map | 25 min | Area 4 |
+| Part 5. Explain it to your neighbours | 10 min | Area 5 (on the other pair's frame) |
+| Part 6. Synthesis, "After" sticky, AI disclosure | 20 min | Areas 6 and 7 |
+
+## Start (5 min)
+
+1. Sit with your partner. One laptop per pair is enough.
+2. Open the [Miro board](https://miro.com/app/board/uXjVECzDfCs=/?share_link_id=964498309322). At the top, in **Pick your frame**, write your names on a free number.
+3. Go to the **Pair frame with that number** and write both your names in the *Names* sticky. This frame is what gets graded.
+4. **Each of you, alone, without looking anything up:** fill your *Before* sticky (area 0). One sentence: what is a ConOps? A guess is fine; this sticky is not graded.
+
+Your frame number decides two things for later. The **last digit** gives your source family for Part 2. The **row** your frame sits in on the board gives your domain for Part 3. Both tables are below.
+
+## Part 1. Video: ConOps in industry (25 min)
+
+Watch the [case study video](https://incose2-my.sharepoint.com/:v:/g/personal/dimitri_masson_incose_net/IQBFYIhoPW5-QpWJnpGzLI39AZ-MRemKOUpEn6MTxc1z7Fc?e=5qLt0h) (about 20 min) and take notes on paper. Then, together, answer the four questions in area 1, one sticky each.
+
+## Part 2. Definitions: what do sources say a ConOps is? (25 min)
+
+**Goal:** collect **three definitions** of "Concept of Operations" from three different sources in **your** source family, so that together the class covers the whole landscape.
+
+**How:**
+
+1. Find a source in your family (table below) that **defines** ConOps.
+2. Open it yourself and find the sentence that defines ConOps.
+3. Fill one **row** of the definitions table in area 2:
+   - **Source**: full reference and URL.
+   - **Definition**: copy it **word for word**, with the page or section.
+   - **A ConOps is a…**: is it presented as a document, a description, a model, a process, a plan, or something else?
+   - **OpsCon and other terms**: what does the source say about OpsCon, Operational Concept, OCD? Write "not mentioned" if nothing.
+4. Repeat for two more sources (three rows in total).
+5. Then close your sources and, together, write **Our definition** (two sentences, your own words) and one point on which your sources **disagree**.
+
+| Last digit of your frame number | Source family | Free sources to start from |
+|---|---|---|
+| 1 or 6 | **Standards** | Standards are paywalled, but their definitions are free: search "concept of operations" or "operational concept" in the [ISO Online Browsing Platform](https://www.iso.org/obp/ui) (terms and definitions are visible without buying), or use the [SEBoK glossary entry](https://sebokwiki.org/wiki/Concept_of_Operations_(ConOps)_(glossary)), which quotes the standard. |
+| 2 or 7 | **Agencies & institutions** | [NASA SE Handbook, section 4.0](https://www.nasa.gov/reference/4-0-system-design-processes/) and its [Appendix S, ConOps outline](https://www.nasa.gov/reference/appendix-s-concept-of-operations-annotated-outline), [US acquisition glossary (Acquipedia)](https://www.dau.edu/acquipedia-article/concept-operations-conops), [SEBoK](https://sebokwiki.org/wiki/Concept_of_Operations_(ConOps)_(glossary)), FAA or EASA documents. |
+| 3 or 8 | **Academic papers** | [Google Scholar](https://scholar.google.com) (click "All versions" to find a free PDF), [NASA Technical Reports Server](https://ntrs.nasa.gov) (all free), [HAL](https://hal.science) (all free). Search "concept of operations" with a topic word (design, human factors, autonomy…). |
+| 4 or 9 | **Practitioners & industry** | Consultancy and tool-vendor guides, for example [SPEC Innovations](https://specinnovations.com/blog/what-goes-into-a-conops) and [ArgonDigital](https://argondigital.com/blog/general/conops-vs-opscon-guide/). Blogs, training material, engineering company pages. |
+| 5 or 0 | **Outside aerospace & defence** | Transport agencies (search "concept of operations" on [rosap.ntl.bts.gov](https://rosap.ntl.bts.gov)), public health and emergency planning ([CDC](https://stacks.cdc.gov), [ASPR TRACIE](https://asprtracie.hhs.gov)), energy (INL, NREL), IT and software. |
+
+A row with no URL, or with a definition you cannot find in the source, does not count.
+
+## Part 3. Find a real ConOps (10 min)
+
+**Goal:** pick **one actual ConOps document** to analyse in Part 4. "Actual" means a document that describes how a specific system or operation will run, and that calls itself a Concept of Operations (or OpsCon, Operational Concept). A guide on how to write a ConOps does not count.
+
+**How:**
+
+1. Find your domain from your frame's **row** on the board (table below).
+2. Choose a document: either one from the list below, or one you find yourself (a search such as `"concept of operations" filetype:pdf` plus a domain word works well). Finding your own is worth more.
+3. **Check the Corpus register** (left of the board, use Ctrl/Cmd+F). Each document may be analysed by **at most two pairs**. If two pairs already have it, choose another.
+4. **Register** your choice: one sticky in the Corpus register with `Pair NN | title | URL`.
+5. Fill the identity table in area 3.
+
+| Row on the board (frame numbers) | Domain |
+|---|---|
+| Rows 1 and 7 (01–10, 61–70) | Aviation & air traffic management, drones |
+| Rows 2 and 8 (11–20, 71–80) | Space |
+| Rows 3 and 9 (21–30, 81–90) | Security & public safety |
+| Row 4 (31–40) | Ground and maritime transport |
+| Row 5 (41–50) | Health & emergency services |
+| Row 6 (51–60) | Energy, industry, smart cities, IT |
+
+### ConOps documents you can open (all checked free on 15 Dec 2026)
+
+**Aviation & air traffic management, drones**
+
+- [FAA, Drone Integration BVLOS ConOps (2025)](https://www.faa.gov/uas/resources/policy_library/Drone-Integration-Concept-of-Operations-May-2025.pdf)
+- [FAA/NASA, UAS Traffic Management (UTM) ConOps v2.0 (2020)](https://www.faa.gov/sites/faa.gov/files/2022-08/UTM_ConOps_v2.pdf)
+- [FAA, Urban Air Mobility ConOps v2.0 (2023)](https://www.faa.gov/sites/faa.gov/files/Urban%20Air%20Mobility%20(UAM)%20Concept%20of%20Operations%202.0_0.pdf)
+- [FAA, LAANC ConOps v2.1 (2020)](https://www.faa.gov/sites/faa.gov/files/uas/programs_partnerships/data_exchange/laanc_for_industry/FAA_LAANC_CONOPS.pdf)
+- [FAA, Info-Centric National Airspace System ConOps (2022)](https://www.faa.gov/sites/faa.gov/files/ICN-ConOps-Dec2022.pdf)
+- [SESAR/EUROCONTROL, CORUS U-space ConOps (2019)](https://www.sesarju.eu/sites/default/files/documents/u-space/CORUS%20ConOps%20vol1.pdf)
+- [SESAR/EUROCONTROL, U-space ConOps edition 4 (2023)](https://www.sesarju.eu/sites/default/files/documents/reports/U-space%20CONOPS%204th%20edition.pdf)
+- [EUROCONTROL, ADS-C Common Service ConOps](../../2025-2026/content/assets/eurocontrol-del-21-oep-wst-12-2-conops-edition-1-0.pdf)
+
+**Space**
+
+- [ESA, ATHENA ConOps (2015)](https://www.cosmos.esa.int/documents/400752/507693/Concept_of_Operations_ISSUE1.1.pdf/a41b9629-9e9b-44a2-838c-8974a5c02f07)
+- [JHU APL for NASA, TIMED mission ConOps (1997)](https://spdf.gsfc.nasa.gov/pub/data/timed/documentation/mdc/hw/7363-9037_TIMED_Concept_of_Operations.pdf)
+- [NASA/DoD/FAA, Space Vehicle Operators ConOps (2004)](https://www.faa.gov/about/office_org/headquarters_offices/ast/media/Space_Vehicle_Operators_CONOPS_v18.pdf)
+- [ConOps for increasingly autonomous space operations](../../2025-2026/content/assets/ConceptOperationIncreasinglyAutonomousSpaceOperations.pdf)
+
+**Security & public safety**
+
+- [US CBP, Predator B unmanned aircraft ConOps (2010)](https://www.texasobserver.org/wp-content/uploads/2013/07/cbp_uas_concept_of_operations2.pdf)
+- [US, National ConOps for Maritime Domain Awareness (DTIC record)](https://apps.dtic.mil/sti/html/tr/ADA501470/index.html)
+- [US DOT, Next Generation 9-1-1 preliminary ConOps (2005)](https://rosap.ntl.bts.gov/view/dot/4026/dot_4026_DS1.pdf)
+
+**Ground and maritime transport**
+
+- [MnDOT, Connected Corridors system ConOps (2018)](https://www.dot.state.mn.us/its/projects/2016-2020/connectedcorridors/conopsfinal.pdf)
+- [US DOT, Connected Vehicle Pilot ConOps, New York City](https://rosap.ntl.bts.gov/view/dot/30881/dot_30881_DS1.pdf)
+- [Univ. of Arizona, Multi-Modal Intelligent Traffic Signal System ConOps (2012)](https://engineering.virginia.edu/sites/default/files/Connected-Vehicle-PFS/Projects/(MMITSS)%20Multi%20Modal%20Traffic%20Signal/MMITSS_1_Task2.3.%20CONOPS%206%20Final_Revised%20-%20Copy.pdf)
+- [Transport for NSW, Operational concept framework for connected and automated vehicles](https://www.transport.nsw.gov.au/system/files/media/documents/2017/Developing%20an%20Operational%20Concept%20Framework%20to%20support%20government%20policy%20and%20regulation%20on%20Connected%20and%20Automated%20Vehicles.pdf)
+
+**Health & emergency services**
+
+- [UK Health Security Agency, Emergency preparedness, resilience and response ConOps (2025)](https://www.gov.uk/government/publications/emergency-preparedness-resilience-and-response-concept-of-operations/emergency-preparedness-resilience-and-response-concept-of-operations)
+- [Los Angeles County, Emerging Infectious Disease healthcare system ConOps (2018)](https://file.lacounty.gov/SDSInter/dhs/1057811_EIDHealthSystemAnnexConOps-July2018Final.pdf)
+- [California Region I, Emerging Infectious Disease transport ConOps (2023)](https://file.lacounty.gov/SDSInter/dhs/1169472_EMS-RegionIREIDTransportConOpsFinalExecuted20230906.pdf)
+- [CDC, Ebola ConOps planning template (2015)](https://stacks.cdc.gov/view/cdc/34381/cdc_34381_DS1.pdf)
+
+**Energy, industry, smart cities, IT**
+
+- [INL, Towards an operational concept for advanced nuclear power plants (2015)](https://inldigitallibrary.inl.gov/sites/sti/sti/6899532.pdf)
+- [INL, Function allocation for an advanced small modular reactor ConOps (2013)](https://inldigitallibrary.inl.gov/sites/sti/sti/5680931.pdf)
+- For this domain, also look for smart-city and utility ConOps on [rosap.ntl.bts.gov](https://rosap.ntl.bts.gov) and on city or utility websites.
+
+## Part 4. Analyse it as a mind map (25 min)
+
+Read your ConOps and grow the mind map in area 4. Around *Our ConOps* (write the title there), six branches are ready:
+
+- **Users & human roles**: who is named? Who is missing, or only called "the user"?
+- **Needs**: which decisions and activities does the ConOps support?
+- **Life cycle**: when is it used? Is it updated, and by whom?
+- **HSI perspectives**: staffing, training, human factors, safety, health, organisation. Present or absent?
+- **Artefact: form**: narrative, graphics, tables, scenarios, models?
+- **Artefact: abstraction**: vision or detailed operations? One system or a whole organisation?
+
+Add stickies next to each branch and link them with a connector. **Every sticky gives a page or section.** Write "not stated" when the document says nothing: that is an answer too.
+
+## Part 5. Explain it to your neighbours (10 min)
+
+Turn to the pair **behind you** (front row: the pair next to you). **Laptops closed.**
+
+- Pair A explains its ConOps in 3 minutes: what it is for, and who it forgets.
+- Pair B then writes its *Neighbours* stickies **in Pair A's frame** (area 5): what we understood, and our questions.
+- Swap.
+
+If your neighbours cannot explain your ConOps back to you, improve your mind map.
+
+## Part 6. Synthesis (20 min)
+
+- Draw a Rich Picture of your ConOps, showing the system, the humans, the environment and the organisations around it. Use stickies and connectors. Add a title and your names.
+- Fill the AI disclosure (area 7).
+- For the project: note which questions **your project's ConOps** should answer that you cannot answer yet.
+
+## AI disclosure
+
+This session is about **your** reading of real documents. If you use an AI tool at some point, fill the *AI disclosure* table at the bottom of your frame: **what** you used it for, **why**, and **how** you checked what it gave you. If you did not use any, write X in the *No AI used* sticky. Honest disclosure is never penalised.
+
+## Your contributions and research
+
+The board also feeds ongoing research on ConOps as an HSI artifact (a corpus of real ConOps and definitions). Names are used for grading only and are removed before any research analysis. If you do not want your frame to be used for research, delete the *"Use for Research"* sticky at the bottom of your frame. It has no effect on your grade.
+
+## Key Concepts
+
+- Concept of Operations vs. Operational Concept (ConOps / OpsCon / OCD)
+- Producers and consumers of a ConOps
+- Life-cycle evolution: ConOps as a living artifact
+- Narrative vs. formalised representations
+- Humans in the ConOps: roles named, roles abstracted away
+
+## Preparation & Readings
+
+- [Acquipedia definition](https://www.dau.edu/acquipedia-article/concept-operations-conops)
+- [SEBoK](https://sebokwiki.org/wiki/Concept_of_Operations_(ConOps)_(glossary))
+- [Joint Publication 5-0: Joint Planning](https://www.airforcespecialtactics.af.mil/Portals/80/prototype/assets/joint-pub-jpub-5-0-joint-planning.pdf)
+- [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/4-0-system-design-processes/)
+- [Last year's session page](../../2025-2026/content/concept-of-operations-conops.qmd), with the full list of analysis questions
