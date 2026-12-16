@@ -20,6 +20,8 @@ website:
               href: 2026-2027/content/course-guides/morning-qcm.qmd
             - text: "Rich-picture synthesis"
               href: 2026-2027/content/course-guides/rich-picture-synthesis.qmd
+            - text: "Case study: individual analysis"
+              href: 2026-2027/content/course-guides/case-study-individual-analysis.qmd
         - section: "Classes & sessions"
           contents:
             - text: "HSI introduction & rich pictures"

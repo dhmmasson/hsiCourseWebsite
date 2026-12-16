@@ -11,6 +11,10 @@ type: project-session
 
 # AeroSec Case Study: Workshop on the Partners' Models
 
+::: {.callout-note}
+This session includes the individual assignment [Case study: individual analysis](course-guides/case-study-individual-analysis.qmd), handed in and peer reviewed on Moodle.
+:::
+
 ## Session Focus
 
 Work in groups, on Miro, on the mission-engineering diagrams of the AeroSec maritime scenario provided by the partner modelling team.

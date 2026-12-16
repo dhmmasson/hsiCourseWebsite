@@ -1,0 +1,74 @@
+---
+title: "Case Study: Individual Analysis and Peer Review"
+description: "Individual PDF on the AeroSec case (ConOps, rich picture, HSI perspective, LiU scenario as a task model), then written peer review on Moodle."
+authors: ["D. Masson"]
+date: 2026-12-16
+type: assignment
+---
+
+# Case Study: Individual Analysis and Peer Review
+
+## Overview
+
+The course is built around one case study, shared by several universities. This activity runs on **Moodle** (workshop "Case Study - Activity 1") in two phases:
+
+1. **Submission (individual)**: you hand in one PDF. You work on it for 2 hours today (16 December) and the start of tomorrow morning.
+2. **Peer review (tomorrow)**: you read the work of classmates and write comments. There are no grades in this phase: the point is written, useful feedback.
+
+You work **alone**. Nobody will tell you which method to use for which question: go back to the earlier sessions ([Concept of Operations](../concept-of-operations-session.qmd), [sociotechnical systems](../sociotechnical-systems-and-systemic-cognition-session.qmd), [Scenario-Driven Engineering](../scenario-driven-engineering-session.qmd), HSI perspectives, activity analysis) and reuse what fits. Choosing a method and explaining why is part of the work.
+
+## Documents
+
+The three sources are on the Moodle course page, in the **Case Study** section:
+
+- the **initial case document** (Aerosec Storytelling);
+- the **HSI plan** (Aerosec HSI Plan), written by our guest lecturer Guy and two former students;
+- the **mission-engineering documents from the Linköping University (LiU) student team** (Aerosec Mission Engineering), including the mission thread by Pele and William.
+
+See also the [AeroSec project brief](../../project.qmd) and the [HSI plan study notes](../../aerosec-hsi-plan-notes.qmd).
+
+## Suggested pacing
+
+- **Today**: read the three sources, then write the ConOps (part 1) and draw the rich picture (part 2).
+- **Tomorrow morning**: analyse the LiU work and propose your own (parts 3 and 4).
+
+## What to hand in
+
+One **PDF** with the four parts below, plus a short AI-use statement at the end. Every claim about a source document gives a page or section.
+
+### 1. A ConOps of the project
+
+Write the Concept of Operations of the project **as you understand it** from the original case document, the HSI plan and the LiU mission-engineering documents. Keep it at ConOps level: what the system is for, who is involved, in which environment, and how operations run, rather than a detailed design. Name the human roles: "the user" or "the operator" alone is not enough. When the sources disagree or say nothing on a point, say so and give a section or page reference.
+
+### 2. At least one rich picture
+
+Draw at least one rich picture that goes with your ConOps. Show people, organisations, technology, information flows, and conflicts or concerns. Hand drawings are fine if they are scanned and readable. Under the picture, write a short paragraph saying what it shows that the ConOps text does not.
+
+### 3. The HSI perspective(s) that matter most
+
+Choose the HSI perspective or perspectives you think matter most for this project (for example staffing, personnel, training, human factors engineering, safety, occupational health, habitability, survivability). Explain **why**: what in the case and in your ConOps makes this perspective critical, and what could go wrong if it were neglected.
+
+### 4. One LiU scenario, reworked through your perspective
+
+Take **one scenario** from the LiU mission thread (Pele and William) and go deeper with **scenario-based design** and an **activity-analysis** approach.
+
+The LiU work lists operational activities, but no performers yet. For the activities in your scenario, ask: if a human performs this activity, what does it entail? Consider performance (what must be done, how fast, how well), constraints (time, workload, environment, rules), and resources (information, tools, skills, other people).
+
+One example worth exploring: in the LiU model, there is a missing step between **detecting an object** and **treating it as a concern**. Someone has to categorise or identify the object: automation, an operator, or a capability shared between the two. That step, and the resources it needs, are not modelled. You may use this example or find your own.
+
+Express your result as a **task model**, for example a BPMN diagram with lanes for the performers (humans, automation, shared). Explain how your choices follow from the HSI perspective you chose in part 3.
+
+### AI-use statement
+
+At the end of your PDF, add a short section: did you use an AI tool? If yes, say what for and how you checked what it produced. If not, write "No AI used". This statement is never penalised.
+
+## Peer review (tomorrow)
+
+You review the work of classmates on Moodle. **Do not give grades: write comments.** Good comments are specific, point to a place in the document, and suggest how to improve. Be honest and kind: say what works, and what is missing or could be better. You answer these questions:
+
+1. **ConOps or too detailed?** Is part 1 really a ConOps (what the system is for, who, where, how operations run), or does it slide into detailed design or a summary of the documents? Give an example.
+2. **ConOps criteria.** Which criteria from our Concept of Operations session does this ConOps meet (named human roles, stakeholders, environment, life cycle, current vs. future situation, readers and purpose...)? Which are missing?
+3. **Rich picture.** Is the rich picture actually a picture (not a block diagram or a text in boxes)? Is it rich (people, organisations, technology, flows, conflicts and concerns)? Does it help explain the project, beyond what the text says?
+4. **HSI perspective.** Is the choice of HSI perspective(s) justified by the case? Is the argument convincing, and is anything important left out?
+5. **Scenario and task model.** Does the scenario and its BPMN (or other task model) rework the LiU scenario through the chosen perspective? Are performers, constraints and resources made explicit? Is the step between detection and concern (or another gap) handled?
+6. **Overall.** The one strength you would keep, and the one change that would improve the work most.

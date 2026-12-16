@@ -11,6 +11,10 @@ type: project-session
 
 # AeroSec Case Study: Get into the Case
 
+::: {.callout-note}
+This session includes the individual assignment [Case study: individual analysis](course-guides/case-study-individual-analysis.qmd), handed in and peer reviewed on Moodle.
+:::
+
 ## Session Focus
 
 Build a first shared understanding of the [AeroSec maritime surveillance case](../project.qmd).
