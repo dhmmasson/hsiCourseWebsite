@@ -21,6 +21,12 @@ Examines how people, organizations, technologies, and contexts interact in compl
 - Explain how context and interactions can contribute to emergent behavior.
 - Relate systemic cognition to the analysis and design of complex systems.
 
+## Slides
+
+![An Epistemological Approach to Human Systems Integration (15 December 2026)](<../resources/HSI-An epistemological approach GAB 15DEC26.pdf>){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
+
+![Human Systems Integration for Human Space Flights (ISAE-SUPAERO, 8 December 2026)](<../resources/HSI HSF ISAE-SUPAERO 08DEC26 v2.pdf>){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
+
 ## Case Connection
 
 Use the [AeroSec project brief](../project.qmd) as an initial example, keeping confirmed information distinct from open questions.
