@@ -1,6 +1,7 @@
 ---
 title: "AeroSec HSI Plan: Study Notes"
 description: "Key ideas of the AeroSec Human Systems Integration Plan, to prepare the HSI Plan QCMs."
+draft: true
 ---
 
 # AeroSec HSI Plan: Study Notes
@@ -54,4 +55,11 @@ Evaluation grows with the maturity of the design: operational model reviews and 
 
 ## The plan's HSI priorities
 
-Clear authority · shared situation awareness · visible automation modes · manageable workload · acknowledged communications · decision support that shows uncertainty · error recovery · training for degraded conditions.
+- Clear authority 
+- shared situation awareness 
+- visible automation modes 
+- manageable workload 
+- acknowledged communications 
+- decision support that shows uncertainty 
+- error recovery 
+- training for degraded conditions.

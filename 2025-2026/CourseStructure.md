@@ -1,3 +1,7 @@
+---
+draft: true 
+---
+
 # this is for the AI to generate a course structure document for the academic year 2025-2026
 
 the website should have the following ; 
