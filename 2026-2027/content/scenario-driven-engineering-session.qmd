@@ -20,3 +20,9 @@ Introduces scenarios as a way to make future use concrete early in design. Scena
 - Explain why scenarios are useful for complex, ill-defined design problems.
 - Distinguish descriptions of current situations from proposed future situations.
 - Use scenarios to expose assumptions, design trade-offs, and questions for further analysis.
+
+## Slides
+
+![Scenario-Based Design (16 December 2026)](../resources/SBD20261216-ScenarioBasedDesign.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
+
+![Wizard of Oil: designing an operation room for a fleet of robots on an oil rig (16 December 2026)](../resources/WizardOfOil_HsiCourse_2026-12-16.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}

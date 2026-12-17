@@ -15,8 +15,63 @@ type: class
 
 Introduces methods for understanding human activity in its real context, including observation, semi-structured interviews, and questionnaires. The session distinguishes prescribed tasks from actual activity and considers how evidence can inform design.
 
+Ergonomics (from the Greek *ergon*, work, and *nomos*, law) studies the interactions between humans and the other components of a system. In the design of sociotechnical systems, the ergonomist makes sure users' needs are taken into account by producing knowledge about the **actual activity** of users and operators: field data are collected, analysed (quantitatively and qualitatively), and then turned into needs, requirements and recommendations that define, correct or complete the orientations of a project.
+
 ## Session Objectives
 
 - Explain the difference between prescribed work and actual activity.
 - Select an appropriate method for collecting contextual information.
 - Relate field evidence to user-centered design decisions.
+
+## Slides
+
+The slides (in French) are by Rémi Duhamel.
+
+![Ethnographic Tools: observation and semi-structured interviews (R. Duhamel)](../resources/HSI_EthnographicTools_RemiDuhamel2025.pdf){width=100% height="600px" toolbar=0 navpanes=0 statusbar=0 messages=0 view=Fit}
+
+## Key Concepts
+
+### The ergonomist's toolbox
+
+Methods borrowed from the human sciences (anthropology, ethnography, sociology, psychology), which can be combined as needed:
+
+- document analysis;
+- observations;
+- interviews;
+- questionnaires;
+- experiments, simulations and user tests, possibly with measures (performance, omissions, heart rate, eye tracking, etc.).
+
+### Observation
+
+Ethnographic methods observe an individual or a group **in situ**, in their natural context, to collect information about people as they act naturally.
+
+- **Global** observation looks at behaviour during an activity without a predefined object; **systematic** observation focuses on a precise, isolated and repeated task.
+- Observation gives access to non-verbal behaviour that users are not always aware of (frustrations, irritants), to the physical, cultural, social and organisational environment of the activity, and lets you test hypotheses or measure behaviours.
+- **Level of involvement**, from least to most: tracking (video, screen, data logs), *fly on the wall*, shadowing, contextual inquiry, and the undercover agent who takes on a role in the situation. Participant observation gives the deepest understanding, but the observer changes the situation and can bias the observations.
+- **Planning**: define the object of study, then specify the users and the context. These choices determine the type of observation and the level of involvement, and then the place, duration and equipment.
+- **Tools and data**: an observation grid prepared in advance (date, time, duration; what is observed; patterns of actions, reactions, verbalisations and behaviours), video and audio recordings, observation logs, and analysis of the artefacts people use.
+- **Outputs**: activity analysis report, personas, usage scenarios, experience maps.
+- Observation is a cognitive skill that is learned and trained. No situation can be described exhaustively (Perec, *Tentative d'épuisement d'un lieu parisien*); the attention we direct at the world shapes what we record (Queneau, *Exercices de style*). Observing well means orienting attention towards your objectives.
+
+### Semi-structured interviews
+
+The most widespread qualitative data collection method: a conversation of about 45 to 90 minutes, usually face to face, that helps people put their activity into words. It explores the context of use, user needs, the evaluation of a system, the information operators use during a task, and their mental representations.
+
+- **Directive** interviews follow the guide strictly, close to a questionnaire; **non-directive** (exploratory) interviews start from one open prompt and let the person speak; **semi-structured** interviews follow an interview guide but allow follow-up questions to dig deeper, and new questions when an unexpected theme comes up.
+- **Building the interview guide**:
+  - *Introduction*: purpose, themes and duration; consent to record; guaranteed anonymity and collective analysis of the data.
+  - *Body*: order themes from the most factual to the most sensitive; start with a presentation theme ("Can you describe a typical day?"); keep delicate questions for the end, phrased impersonally and starting with positive situations; ask open questions ("How often do you use your GPS?" rather than "Do you often use your GPS?"); rating scales can be used to evaluate supports.
+  - *End*: ask whether the person has anything to add, then thank them.
+  - Pre-test the guide with colleagues. Interview representative users until **saturation**, when new interviews no longer bring anything new.
+- **Interviewer attitude**: stay neutral, listen patiently, manage silences, be attentive and curious, reformulate, take brief notes, and steer back to the topic. Avoid advising, judging, reassuring, leading, interpreting, answering for the participant, or reading the guide aloud.
+- **Analysis**: full verbatim transcription (about four hours per hour of interview) or transcription of key points grouped by theme; **thematic analysis** (Braun & Clarke, 2006) with a coding grid whose categories are homogeneous, exhaustive, exclusive, objective and relevant; discourse analysis (argumentative, enunciative, narrative, descriptive styles).
+- **Limits**: interviews are time-consuming and not suited to large samples or quick data collection; off-site interviews rely on memory; people cannot give every detail of past events, predict the future, or imagine products that do not exist yet.
+
+## In-Class Activities
+
+- **(In)exhaustiveness**: spend 10 minutes making a systematic inventory of everything happening around you (entities, movements, sounds, changes), then turn it into a list of at least thirty items and compare lists across the class.
+- **Series of questions**: observe any element around you for about ten minutes and write 25 questions about it (its form, state, functions, uses) without trying to answer them. Applied to a technical system, this is a good starting point for designing similar objects.
+
+## Case Connection
+
+For the [AeroSec project](../project.qmd), think about how you would collect evidence on the actual activity of the maritime surveillance operators: which situations you would observe, at which level of involvement, and which themes an interview guide with an operator or a mission planner would cover. Keep what you could observe distinct from what you would have to assume.
